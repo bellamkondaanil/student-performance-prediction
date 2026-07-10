@@ -95,4 +95,4 @@ Dataset contains 1000 student records with:
 
 You can access the deployed application here:
 
-https://your-streamlit-url.streamlit.app/
+[https://your-streamlit-url.streamlit.app/](https://student-performance-prediction-g39bz3ocmgxthmriyzmsc8.streamlit.app/)
