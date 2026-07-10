@@ -89,3 +89,10 @@ Dataset contains 1000 student records with:
 - Add more ML algorithms
 - Add student performance recommendations
 - Improve UI designls
+
+
+## 🌐 Live Demo
+
+You can access the deployed application here:
+
+https://your-streamlit-url.streamlit.app/
